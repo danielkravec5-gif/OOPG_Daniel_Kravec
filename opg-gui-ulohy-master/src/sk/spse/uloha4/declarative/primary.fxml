@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="sk.spse.uloha4.declarative.Controller"
+            prefWidth="700"
+            prefHeight="320"
+            style="-fx-background-color: #f0f0f0;">
+
+    <center>
+        <TilePane prefColumns="4" prefTileWidth="170" prefTileHeight="210">
+            <children>
+                <VBox fx:id="vbox1"
+                      alignment="CENTER"
+                      prefWidth="170"
+                      prefHeight="210"
+                      style="-fx-background-color: blue;">
+                    <children>
+                        <ImageView fx:id="image1" fitWidth="90" fitHeight="140" preserveRatio="false">
+                            <image>
+                                <Image url="@soup2.png"/>
+                            </image>
+                        </ImageView>
+                    </children>
+                </VBox>
+
+                <VBox fx:id="vbox2"
+                      alignment="CENTER"
+                      prefWidth="170"
+                      prefHeight="210"
+                      style="-fx-background-color: yellow;">
+                    <children>
+                        <ImageView fx:id="image2" fitWidth="90" fitHeight="140" preserveRatio="false">
+                            <image>
+                                <Image url="@soup2.png"/>
+                            </image>
+                        </ImageView>
+                    </children>
+                </VBox>
+
+                <VBox fx:id="vbox3"
+                      alignment="CENTER"
+                      prefWidth="170"
+                      prefHeight="210"
+                      style="-fx-background-color: green;">
+                    <children>
+                        <ImageView fx:id="image3" fitWidth="90" fitHeight="140" preserveRatio="false">
+                            <image>
+                                <Image url="@soup2.png"/>
+                            </image>
+                        </ImageView>
+                    </children>
+                </VBox>
+
+                <VBox fx:id="vbox4"
+                      alignment="CENTER"
+                      prefWidth="170"
+                      prefHeight="210"
+                      style="-fx-background-color: red;">
+                    <children>
+                        <ImageView fx:id="image4" fitWidth="90" fitHeight="140" preserveRatio="false">
+                            <image>
+                                <Image url="@soup2.png"/>
+                            </image>
+                        </ImageView>
+                    </children>
+                </VBox>
+            </children>
+        </TilePane>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER_LEFT" spacing="12" style="-fx-padding: 14;">
+            <children>
+                <Label text="&quot;In the future, everyone will be world-famous for 15 minutes&quot;&#10;- Andy Warhol"
+                       style="-fx-font-size: 18px; -fx-text-fill: #555555;"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Randomize"
+                        onAction="#onRandomize"
+                        style="-fx-border-color: deepskyblue; -fx-border-width: 2;"/>
+                <Button text="Close"
+                        onAction="#onClose"/>
+            </children>
+        </HBox>
+    </bottom>
+
+</BorderPane>
